@@ -1,0 +1,10 @@
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\bin\Debug\ProjetoPVB2°Bim.exe.config
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\bin\Debug\ProjetoPVB2°Bim.exe
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\bin\Debug\ProjetoPVB2°Bim.pdb
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2°Bim.csproj.AssemblyReference.cache
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2_Bim.Form1.resources
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2_Bim.Properties.Resources.resources
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2°Bim.csproj.GenerateResource.cache
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2°Bim.csproj.CoreCompileInputs.cache
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2°Bim.exe
+C:\Users\Master\source\repos\ProjetoPVB2°Bim\ProjetoPVB2°Bim\obj\Debug\ProjetoPVB2°Bim.pdb
